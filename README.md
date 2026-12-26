@@ -1,50 +1,49 @@
-# Sulfire - Site Institucional
+# Sulfire Site
 
-Este é o repositório do site institucional da empresa Sulfire, desenvolvido com foco em apresentação de produtos. O projeto utiliza as seguintes tecnologias:
+Catalog website for Sulfire fire-safety products, with contact, login, and admin screens.
 
-- [Vite](https://vitejs.dev/) para build e desenvolvimento rápido
-- [Material UI](https://mui.com/) para componentes visuais modernos
-- [Framer Motion](https://www.framer.com/motion/) para animações fluidas
-- Multipágina e responsivo
+Live site: https://www.sulfire.com.br/
 
-## Como rodar o projeto
+## Screenshot
 
-1. **Clone o repositório:**
-    ```bash
-    git clone https://github.com/seu-usuario/sulfire-site.git
-    cd sulfire-site
-    ```
+TODO: add a screenshot of the live site.
 
-2. **Instale as dependências:**
-    ```bash
-    npm install
-    ```
+## Features
 
-3. **Configure o Firebase Storage:**
-    - Crie um projeto no [Firebase](https://console.firebase.google.com/).
-    - Obtenha as credenciais de acesso (configuração do Firebase).
-    - Crie um arquivo `.env` na raiz do projeto e adicione suas credenciais conforme o modelo abaixo:
+- Multi-page product and company pages
+- Admin login and catalog management screens
+- Contact form
+- Calls the Sulfire API at `https://api.sulfire.com.br`
 
-      ```
-      VITE_FIREBASE_API_KEY=...
-      VITE_FIREBASE_AUTH_DOMAIN=...
-      VITE_FIREBASE_PROJECT_ID=...
-      VITE_FIREBASE_STORAGE_BUCKET=...
-      VITE_FIREBASE_MESSAGING_SENDER_ID=...
-      VITE_FIREBASE_APP_ID=...
-      ```
+## Tech Stack
 
-4. **Inicie o projeto:**
-    ```bash
-    npm run dev
-    ```
+- React 18, TypeScript, Vite
+- React Router, TanStack Query, Axios
+- MUI and Tailwind CSS
+- Firebase client SDK
+- Motion
 
-## Funcionalidades
+## Getting Started
 
-- **Multipágina:** Estrutura organizada para diferentes seções da empresa/produtos.
-- **Responsivo:** Layout adaptável para dispositivos móveis e desktops.
-- **Fácil deploy:** Pronto para ser hospedado em qualquer serviço de static hosting.
+```bash
+npm install
+npm run dev
+```
 
+The Vite dev server is configured on port 8080.
 
+Create a `.env` file with the Firebase client variables used in the code:
 
-Feito com ❤️ por Sulfire.
+- `VITE_FIREBASE_API_KEY`
+- `VITE_FIREBASE_AUTH_DOMAIN`
+- `VITE_FIREBASE_PROJECT_ID`
+- `VITE_FIREBASE_STORAGE_BUCKET`
+- `VITE_FIREBASE_MESSAGING_SENDER_ID`
+- `VITE_FIREBASE_APP_ID`
+- `VITE_FIREBASE_MEASUREMENT_ID`
+
+Build with `npm run build`.
+
+## Project Status
+
+The site is live on the company domain. Catalog data comes from `api.sulfire.com.br`.
